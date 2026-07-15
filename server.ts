@@ -202,6 +202,50 @@ const FALLBACK_ARTICLES: Article[] = [
     publishedAt: new Date(Date.now() - 24 * 3600 * 1000).toISOString(),
     language: "en"
   },
+  {
+    id: "fb-te-3",
+    title: "The Rise of Large Action Models (LAMs): Bridging Chatbots with Autonomous Execution",
+    summary: "Software engineering labs transition from simple conversational models to agents capable of executing complex multi-step workflows, API calling, and robotic actions.",
+    url: "https://techcrunch.com",
+    imageUrl: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+    source: "TechCrunch",
+    category: "technology",
+    publishedAt: new Date(Date.now() - 2 * 3600 * 1000).toISOString(),
+    language: "en"
+  },
+  {
+    id: "fb-te-4",
+    title: "WebAssembly (Wasm) Redefining Browser Capabilities for Complex Desktop Applications",
+    summary: "Wasm achieves native-level rendering speeds inside standard web browsers, enabling seamless execution of resource-heavy 3D engines, video editors, and local AI runtimes.",
+    url: "https://www.theverge.com",
+    imageUrl: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80",
+    source: "The Verge",
+    category: "technology",
+    publishedAt: new Date(Date.now() - 15 * 3600 * 1000).toISOString(),
+    language: "en"
+  },
+  {
+    id: "fb-te-5",
+    title: "Dhaka Association of Software Services Outlines Strategic AI Upskilling for 100,000 Developers",
+    summary: "An expansive national initiative targets training engineering graduates in modern LLM fine-tuning, retrieval-augmented generation (RAG), and cloud engineering frameworks.",
+    url: "https://www.thedailystar.net",
+    imageUrl: "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=80",
+    source: "The Daily Star",
+    category: "technology",
+    publishedAt: new Date(Date.now() - 4 * 3600 * 1000).toISOString(),
+    language: "en"
+  },
+  {
+    id: "fb-te-bn-1",
+    title: "বাংলাদেশি প্রোগ্রামারদের জন্য ১ লক্ষ এআই স্কলারশিপের ঘোষণা",
+    summary: "জাতীয় আইসিটি সেল ও বেসিস যৌথভাবে ডেভেলপারদের আধুনিক এআই মডেলিং ও ক্লাউড ইঞ্জিনিয়ারিংয়ে দক্ষ করে তুলতে এআই ট্রেনিং প্রোগ্রামের ঘোষণা দিয়েছে।",
+    url: "https://www.prothomalo.com",
+    imageUrl: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+    source: "প্রথম আলো",
+    category: "technology",
+    publishedAt: new Date(Date.now() - 10 * 3600 * 1000).toISOString(),
+    language: "bn"
+  },
 
   // ENTERTAINMENT
   {
@@ -213,6 +257,17 @@ const FALLBACK_ARTICLES: Article[] = [
     source: "The Daily Star",
     category: "entertainment",
     publishedAt: new Date(Date.now() - 14 * 3600 * 1000).toISOString(),
+    language: "en"
+  },
+  {
+    id: "fb-ent-2",
+    title: "Streaming Platforms Experience Substantial Growth in Bengali Original Content Production",
+    summary: "As high-speed internet expands into rural Bangladesh, local OTT platforms report millions of new subscribers, driving massive investments in web series and documentaries.",
+    url: "https://en.prothomalo.com",
+    imageUrl: "https://images.unsplash.com/photo-1593789198777-f29bc259780e?auto=format&fit=crop&w=800&q=80",
+    source: "Prothom Alo English",
+    category: "entertainment",
+    publishedAt: new Date(Date.now() - 28 * 3600 * 1000).toISOString(),
     language: "en"
   },
 
@@ -228,6 +283,28 @@ const FALLBACK_ARTICLES: Article[] = [
     publishedAt: new Date(Date.now() - 11 * 3600 * 1000).toISOString(),
     language: "en"
   },
+  {
+    id: "fb-sc-2",
+    title: "James Webb Space Telescope Maps Rich Atmospheric Composition of Moderate Exoplanets",
+    summary: "Astrophysicists confirm the presence of methane, water vapour, and carbon dioxide, intensifying the search for biosignature molecules on rocky alien worlds.",
+    url: "https://www.bbc.com/news",
+    imageUrl: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+    source: "BBC News",
+    category: "science-health",
+    publishedAt: new Date(Date.now() - 8 * 3600 * 1000).toISOString(),
+    language: "en"
+  },
+  {
+    id: "fb-sc-3",
+    title: "Clinical Trials of Personalized Cancer Vaccines Demonstrate High Efficacy Rates",
+    summary: "Modern mRNA-based therapeutics custom-designed for individual patients trigger a potent immune response, substantially lowering cancer recurrence rates.",
+    url: "https://www.scientificamerican.com",
+    imageUrl: "https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&w=800&q=80",
+    source: "Scientific American",
+    category: "science-health",
+    publishedAt: new Date(Date.now() - 16 * 3600 * 1000).toISOString(),
+    language: "en"
+  },
 
   // OPINION
   {
@@ -239,6 +316,17 @@ const FALLBACK_ARTICLES: Article[] = [
     source: "The Daily Star",
     category: "opinion",
     publishedAt: new Date(Date.now() - 2 * 24 * 3600 * 1000).toISOString(),
+    language: "en"
+  },
+  {
+    id: "fb-op-2",
+    title: "The Imperative of Reforming Technical Education to Thrive in the Automation Era",
+    summary: "An in-depth op-ed discussing how Bangladesh's higher education system must move towards hands-on engineering, creative problem solving, and analytical coding disciplines.",
+    url: "https://www.dhakatribune.com",
+    imageUrl: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80",
+    source: "Dhaka Tribune",
+    category: "opinion",
+    publishedAt: new Date(Date.now() - 36 * 3600 * 1000).toISOString(),
     language: "en"
   }
 ];
@@ -261,30 +349,71 @@ const RSS_SOURCES: Record<string, { url: string; sourceName: string; category: s
     { url: "https://www.thedailystar.net/views/common/rss.xml", sourceName: "The Daily Star", category: "bangladesh", lang: "en" },
     { url: "https://www.dhakatribune.com/feed", sourceName: "Dhaka Tribune", category: "bangladesh", lang: "en" },
     { url: "https://en.prothomalo.com/feed", sourceName: "Prothom Alo English", category: "bangladesh", lang: "en" },
-    { url: "https://www.prothomalo.com/feed", sourceName: "প্রথম আলো", category: "bangladesh", lang: "bn" }
+    { url: "https://www.prothomalo.com/feed", sourceName: "প্রথম আলো", category: "bangladesh", lang: "bn" },
+    { url: "https://www.dailynayadiganta.com/feed", sourceName: "নয়া দিগন্ত", category: "bangladesh", lang: "bn" },
+    { url: "https://www.jagonews24.com/feed", sourceName: "জাগো নিউজ", category: "bangladesh", lang: "bn" },
+    { url: "https://www.somoynews.tv/feed", sourceName: "সময় নিউজ", category: "bangladesh", lang: "bn" }
   ],
   global: [
     { url: "https://www.aljazeera.com/xml/rss/all.xml", sourceName: "Al Jazeera", category: "global", lang: "en" },
     { url: "https://feeds.bbci.co.uk/news/world/rss.xml", sourceName: "BBC News", category: "global", lang: "en" },
-    { url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", sourceName: "NYT World", category: "global", lang: "en" }
+    { url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", sourceName: "NYT World", category: "global", lang: "en" },
+    { url: "https://www.theguardian.com/world/rss", sourceName: "The Guardian", category: "global", lang: "en" },
+    { url: "https://rss.dw.com/rdf/rss-en-all", sourceName: "Deutsche Welle", category: "global", lang: "en" },
+    { url: "https://feeds.npr.org/1001/rss.xml", sourceName: "NPR News", category: "global", lang: "en" },
+    { url: "https://news.sky.com/feeds/info/world.xml", sourceName: "Sky News", category: "global", lang: "en" }
   ],
   business: [
-    { url: "https://www.thedailystar.net/business/rss.xml", sourceName: "The Daily Star", category: "business", lang: "en" },
-    { url: "https://feeds.bbci.co.uk/news/business/rss.xml", sourceName: "BBC Business", category: "business", lang: "en" }
+    { url: "https://www.thedailystar.net/business/rss.xml", sourceName: "The Daily Star Business", category: "business", lang: "en" },
+    { url: "https://feeds.bbci.co.uk/news/business/rss.xml", sourceName: "BBC Business", category: "business", lang: "en" },
+    { url: "https://www.tbsnews.net/business/rss.xml", sourceName: "The Business Standard", category: "business", lang: "en" },
+    { url: "https://www.dhakatribune.com/feed/business", sourceName: "Dhaka Tribune Business", category: "business", lang: "en" },
+    { url: "https://www.cnbc.com/id/10001147/device/rss/rss.html", sourceName: "CNBC", category: "business", lang: "en" },
+    { url: "https://finance.yahoo.com/news/rssindex", sourceName: "Yahoo Finance", category: "business", lang: "en" },
+    { url: "https://www.forbes.com/business/feed/", sourceName: "Forbes Business", category: "business", lang: "en" }
   ],
   sports: [
     { url: "https://www.thedailystar.net/sports/rss.xml", sourceName: "The Daily Star", category: "sports", lang: "en" },
-    { url: "https://feeds.bbci.co.uk/news/video_and_audio/technology/rss.xml", sourceName: "BBC Sports", category: "sports", lang: "en" } // fallback or general
+    { url: "https://feeds.bbci.co.uk/news/sport/rss.xml", sourceName: "BBC Sports", category: "sports", lang: "en" },
+    { url: "https://en.prothomalo.com/feed/sports", sourceName: "Prothom Alo Sports", category: "sports", lang: "en" },
+    { url: "https://www.espncricinfo.com/feed", sourceName: "ESPN Cricinfo", category: "sports", lang: "en" },
+    { url: "https://sports.yahoo.com/rss/", sourceName: "Yahoo Sports", category: "sports", lang: "en" }
   ],
   technology: [
-    { url: "https://www.thedailystar.net/tech-startup/rss.xml", sourceName: "The Daily Star", category: "technology", lang: "en" },
-    { url: "https://feeds.bbci.co.uk/news/technology/rss.xml", sourceName: "BBC Tech", category: "technology", lang: "en" }
+    { url: "https://www.thedailystar.net/tech-startup/rss.xml", sourceName: "The Daily Star Tech", category: "technology", lang: "en" },
+    { url: "https://feeds.bbci.co.uk/news/technology/rss.xml", sourceName: "BBC Tech", category: "technology", lang: "en" },
+    { url: "https://techcrunch.com/feed/", sourceName: "TechCrunch", category: "technology", lang: "en" },
+    { url: "https://www.theverge.com/rss/index.xml", sourceName: "The Verge", category: "technology", lang: "en" },
+    { url: "https://www.wired.com/feed/rss", sourceName: "Wired", category: "technology", lang: "en" },
+    { url: "https://news.ycombinator.com/rss", sourceName: "Hacker News", category: "technology", lang: "en" },
+    { url: "https://www.engadget.com/rss.xml", sourceName: "Engadget", category: "technology", lang: "en" },
+    { url: "https://feeds.arstechnica.com/arstechnica/index", sourceName: "Ars Technica", category: "technology", lang: "en" },
+    { url: "https://gizmodo.com/rss", sourceName: "Gizmodo", category: "technology", lang: "en" },
+    { url: "https://readwrite.com/feed/", sourceName: "ReadWrite", category: "technology", lang: "en" }
   ],
   entertainment: [
-    { url: "https://www.thedailystar.net/entertainment/rss.xml", sourceName: "The Daily Star", category: "entertainment", lang: "en" }
+    { url: "https://www.thedailystar.net/entertainment/rss.xml", sourceName: "The Daily Star", category: "entertainment", lang: "en" },
+    { url: "https://en.prothomalo.com/feed/entertainment", sourceName: "Prothom Alo Entertainment", category: "entertainment", lang: "en" },
+    { url: "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml", sourceName: "BBC Entertainment", category: "entertainment", lang: "en" },
+    { url: "https://variety.com/feed/", sourceName: "Variety", category: "entertainment", lang: "en" },
+    { url: "https://www.hollywoodreporter.com/feed/", sourceName: "Hollywood Reporter", category: "entertainment", lang: "en" },
+    { url: "https://www.rollingstone.com/feed/", sourceName: "Rolling Stone", category: "entertainment", lang: "en" }
   ],
   opinion: [
-    { url: "https://www.thedailystar.net/opinion/rss.xml", sourceName: "The Daily Star Opinion", category: "opinion", lang: "en" }
+    { url: "https://www.thedailystar.net/opinion/rss.xml", sourceName: "The Daily Star Opinion", category: "opinion", lang: "en" },
+    { url: "https://en.prothomalo.com/feed/opinion", sourceName: "Prothom Alo Opinion", category: "opinion", lang: "en" },
+    { url: "https://www.dhakatribune.com/feed/opinion", sourceName: "Dhaka Tribune Opinion", category: "opinion", lang: "en" },
+    { url: "https://rss.nytimes.com/services/xml/rss/nyt/Opinion.xml", sourceName: "NYT Opinion", category: "opinion", lang: "en" },
+    { url: "https://www.theguardian.com/commentisfree/rss", sourceName: "The Guardian Opinion", category: "opinion", lang: "en" }
+  ],
+  "science-health": [
+    { url: "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml", sourceName: "BBC Science & Environment", category: "science-health", lang: "en" },
+    { url: "https://feeds.bbci.co.uk/news/health/rss.xml", sourceName: "BBC Health", category: "science-health", lang: "en" },
+    { url: "https://en.prothomalo.com/feed/science-technology", sourceName: "Prothom Alo Science & Tech", category: "science-health", lang: "en" },
+    { url: "https://www.scientificamerican.com/feed/", sourceName: "Scientific American", category: "science-health", lang: "en" },
+    { url: "https://www.newscientist.com/feed/home/", sourceName: "New Scientist", category: "science-health", lang: "en" },
+    { url: "https://www.nasa.gov/news-release/feed/", sourceName: "NASA News Releases", category: "science-health", lang: "en" },
+    { url: "https://feeds.feedburner.com/sciencedaily", sourceName: "ScienceDaily", category: "science-health", lang: "en" }
   ]
 };
 
@@ -316,6 +445,55 @@ function findImageUrl(item: any, category: string): string {
   // Return random elegant category fallback
   const cacheKey = `fallback-img-${category}`;
   return fallbacksByCategory[category] || "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80";
+}
+
+async function fetchDevToArticles(): Promise<Article[]> {
+  try {
+    const res = await fetch("https://dev.to/api/articles?per_page=20", {
+      headers: { "User-Agent": "NewsBD-Hub-Aggregator" }
+    });
+    if (!res.ok) return [];
+    const items: any = await res.json();
+    if (!Array.isArray(items)) return [];
+    return items.map((item: any) => ({
+      id: `devto-${item.id}`,
+      title: item.title,
+      summary: item.description || "Tech discussion and insights on software development.",
+      url: item.url,
+      imageUrl: item.cover_image || item.social_image || "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80",
+      source: "DEV.to",
+      category: "technology",
+      publishedAt: item.published_at || new Date().toISOString(),
+      language: "en" as const
+    }));
+  } catch (err) {
+    console.warn("Failed to fetch articles from DEV.to:", err);
+    return [];
+  }
+}
+
+async function fetchSpaceflightNews(): Promise<Article[]> {
+  try {
+    const res = await fetch("https://api.spaceflightnewsapi.net/v4/articles/?limit=15");
+    if (!res.ok) return [];
+    const json: any = await res.json();
+    const items = json.results || [];
+    if (!Array.isArray(items)) return [];
+    return items.map((item: any) => ({
+      id: `spaceflight-${item.id}`,
+      title: item.title,
+      summary: item.summary || "Space exploration and aerospace science coverage.",
+      url: item.url,
+      imageUrl: item.image_url || "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80",
+      source: item.news_site || "Spaceflight News",
+      category: "science-health",
+      publishedAt: item.published_at || new Date().toISOString(),
+      language: "en" as const
+    }));
+  } catch (err) {
+    console.warn("Failed to fetch spaceflight news:", err);
+    return [];
+  }
 }
 
 // FETCH RSS & NORMALIZE
@@ -428,7 +606,28 @@ app.get("/api/news/:category", async (req, res) => {
   if (!articles) {
     try {
       // Fetch RSS articles
-      const liveArticles = await fetchCategoryRSS(category);
+      let liveArticles = await fetchCategoryRSS(category);
+      
+      // Fetch extra public API news to make sections more informative and dynamic
+      if (category === "technology") {
+        try {
+          const devto = await fetchDevToArticles();
+          if (devto && devto.length > 0) {
+            liveArticles = [...liveArticles, ...devto];
+          }
+        } catch (e) {
+          console.warn("DevTo API fetch error:", e);
+        }
+      } else if (category === "science-health") {
+        try {
+          const space = await fetchSpaceflightNews();
+          if (space && space.length > 0) {
+            liveArticles = [...liveArticles, ...space];
+          }
+        } catch (e) {
+          console.warn("Spaceflight API fetch error:", e);
+        }
+      }
       
       // Filter fallbacks for this specific category and language
       const relevantFallbacks = FALLBACK_ARTICLES.filter(a => a.category === category);
